@@ -1,4 +1,4 @@
-# Aspira v1.1
+# Aspira v1.2
 
 **Every dream starts somewhere.** A free, mobile-first Windows Phone Metro-inspired PWA for managing dreams and tracking savings.
 
@@ -16,11 +16,17 @@
 - No deadline: add one using Edit Dream. A due or overdue deadline has no forward recurring requirement; show remaining funds instead.
 - The original localStorage key and backup schema remain unchanged; no data reset or migration required.
 
+## Appearance (v1.2)
+- Settings → Appearance: dark, light or system theme; preset or custom accent; standard/compact tiles; optional animations and compressed background photo.
+- Dream editor: color presets, live tile preview and cover/solid image treatment (the full image remains in dream details).
+- Existing localStorage key and dream schema stay compatible; appearance settings and background are included in JSON backups. Restore older backups with default appearance.
+- Motion honors device reduced-motion preferences. Dark remains the default. Logos unchanged.
+
 ## Deployment
 GitHub Pages: Settings → Pages → Deploy from a branch → main → /(root). Hosted under a project subpath, such as https://darylmilanes.github.io/aspira/ or the equivalent configured custom domain. Use HTTPS or localhost.
 
 ## Limits
-Browser localStorage is not synced or automatically backed up. Export JSON regularly. Large photos may exceed storage quotas. Import replaces all records after confirmation. Manual tile sorting is by creation order; drag-to-reorder and automated reminders are deferred. Savings projections are estimates based only on manually recorded activity. Installed mobile testing remains pending. v1.1: no paid APIs or ads.
+Browser localStorage is not synced or automatically backed up. Export JSON regularly. Large photos may exceed storage quotas. Import replaces all records after confirmation. Manual tile sorting is by creation order; drag-to-reorder and automated reminders are deferred. Savings projections are estimates based only on manually recorded activity. Installed mobile testing remains pending. v1.2: no paid APIs or ads.
 
 ## Versioning
 Update app display version, CSS/JS URLs and service-worker cache name together on future releases. Do not clear localStorage on updates.
