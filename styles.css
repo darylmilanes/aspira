@@ -40,7 +40,7 @@ h1{font-weight:300;font-size:40px;letter-spacing:-1.4px;margin:20px 0 14px}.pivo
 @media(min-width:600px){.shell{padding-left:24px;padding-right:24px}.dream-card.small{grid-column:span 1}.dream-card.wide{grid-column:span 2}.modalwrap{align-items:center}.modal{border:2px solid var(--blue)}}
 @media(max-width:350px){h1{font-size:35px}.tile .name{font-size:16px}.tile-caption{padding:8px}.filter-row select{padding-left:8px;padding-right:28px}.select-control>.lucide-icon{right:7px}.fieldrow{gap:7px}.palette{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
-/* v1.8 uninterrupted imagery and live hold-to-reorder */
+/* v1.8.1 uninterrupted imagery and live hold-to-reorder */
 .dream-grid{position:relative;grid-auto-flow:row}
 .dream-card,.dream-tile{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none;touch-action:pan-y}
 .dream-tile{cursor:pointer;justify-content:flex-end}
@@ -57,7 +57,7 @@ h1{font-weight:300;font-size:40px;letter-spacing:-1.4px;margin:20px 0 14px}.pivo
 
 
 
-/* v1.8 distinct Metro tile footprints and drag drop destinations */
+/* v1.8.1 distinct Metro tile footprints and drag drop destinations */
 :root{--glass:rgba(0,0,0,.32);--tile-row:clamp(106px,24vw,142px)}
 :root[data-theme=light]{--glass:rgba(255,255,255,.40)}
 :root[data-density=compact]{--tile-row:clamp(94px,22vw,124px)}
@@ -96,7 +96,7 @@ body{touch-action:manipulation}
 .dream-editor .field{margin-bottom:9px}
 .dream-editor .formactions{position:sticky;bottom:0;padding-top:8px;background:var(--surface)}
 
-/* v1.8 full-viewport, non-scrolling adaptive board. Editors remain independently scrollable. */
+/* v1.8.1 full-viewport, non-scrolling adaptive board. Editors remain independently scrollable. */
 html,body{width:100%;height:100%;overflow:hidden;overscroll-behavior:none}
 .shell{height:100vh;height:100dvh;min-height:0;max-height:100dvh;display:flex;flex-direction:column;overflow:hidden;padding-bottom:calc(78px + env(safe-area-inset-bottom));padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
 .top{flex:none;position:relative;top:auto}
@@ -118,3 +118,9 @@ h1{flex:none;margin:12px 0 8px}
 #content .empty{min-height:0;height:100%;overflow:hidden}
 @media(min-width:600px){.shell{padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right))}}
 @media(max-height:520px){h1{font-size:clamp(23px,6vh,34px);margin:3px 0}.pivots{margin-bottom:4px}.shell{padding-bottom:calc(64px + env(safe-area-inset-bottom))}.fab{width:44px;height:44px;bottom:calc(10px + env(safe-area-inset-bottom))}}
+
+/* Quiet current-board total, using the existing tab row's spare space. */
+.pivots{align-items:center;gap:clamp(14px,5.5vw,26px)}
+.pivots button{flex:0 0 auto}
+.board-total{margin-inline-start:auto;min-width:0;flex:0 1 auto;color:var(--muted);font-size:11px;font-weight:400;line-height:1.15;text-align:right;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+@media(max-width:350px){.pivots{gap:12px}.board-total{font-size:10px}}

@@ -1,8 +1,9 @@
-# Aspira v1.8
+# Aspira v1.8.1
 
 A private, offline-first mobile dream wishlist. No savings planning or progress tracking.
 
 ## Features
+- The selected tab's total price appears as a small, muted peso amount on the right of the tab row. It updates automatically with edits, additions, deletion and changes in achieved status, and is not a savings target.
 - Tap a dream tile to open its editor directly. Add/edit asks only for dream name, amount in PHP, optional photo, tile color and size; live tile preview, save and cancel. Crop, zoom and position a chosen photo manually; remove or recrop existing photos. One native color control replaces redundant palettes. Editing preserves legacy metadata; saved photos use cover mode.
 - Each tab is a single non-scrolling board. Small tiles occupy one grid cell; medium tiles occupy two columns and two rows; wide tiles occupy four columns and two rows. The grid chooses a fitting column count and cell size for the available screen, retaining proportions while adding or removing dreams. Text and padding scale with tile dimensions; at high density labels may become difficult to read or truncate. The live editor preview uses the predicted board size (scaled down if needed). The editor and photo crop panel can scroll independently. More transparent frosted captions with text shadows improve image visibility.
 - Hold a tile for about 340 ms and drag for live rearrangement. Drop onto the opposite tab to change achieved status, or onto the bottom delete zone (visible only while dragging) to confirm deletion. The tab bar remains visible; edge auto-scroll is disabled. Cancelled drags restore the original order. Alt+arrows/Home/End reorder, Alt+A changes status, Alt+Delete opens delete confirmation.
