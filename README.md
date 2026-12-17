@@ -1,4 +1,4 @@
-# Aspira v1.2
+# Aspira v1.3
 
 **Every dream starts somewhere.** A free, mobile-first Windows Phone Metro-inspired PWA for managing dreams and tracking savings.
 
@@ -22,11 +22,18 @@
 - Existing localStorage key and dream schema stay compatible; appearance settings and background are included in JSON backups. Restore older backups with default appearance.
 - Motion honors device reduced-motion preferences. Dark remains the default. Logos unchanged.
 
+## Dream Insights (v1.3)
+- Insights tab and dream detail shortcut: filter all dreams or a single dream, choose 3, 6 or 12 calendar months.
+- Monthly net savings diverging chart, deposits/withdrawals totals, current funding balance, best positive-net month, funding history, and 25/50/75/100% milestones.
+- Net contributions exclude initial savings; balances include initial savings on the dream creation date. The current month is through today, not month-end. Future-dated transactions are excluded from insights until their date, even though the existing dream detail totals include all recorded entries.
+- Historical milestone dates are reconstructed as first day-end crossings using present targets and current transaction history. They can change if targets or transactions are edited; deleted records cannot be recovered in insights. The latest 12 milestones are shown, with a dream filter for individual history.
+- No storage migration, new account, network requests, or chart library required.
+
 ## Deployment
 GitHub Pages: Settings → Pages → Deploy from a branch → main → /(root). Hosted under a project subpath, such as https://darylmilanes.github.io/aspira/ or the equivalent configured custom domain. Use HTTPS or localhost.
 
 ## Limits
-Browser localStorage is not synced or automatically backed up. Export JSON regularly. Large photos may exceed storage quotas. Import replaces all records after confirmation. Manual tile sorting is by creation order; drag-to-reorder and automated reminders are deferred. Savings projections are estimates based only on manually recorded activity. Installed mobile testing remains pending. v1.2: no paid APIs or ads.
+Browser localStorage is not synced or automatically backed up. Export JSON regularly. Large photos may exceed storage quotas. Import replaces all records after confirmation. Manual tile sorting is by creation order; drag-to-reorder and automated reminders are deferred. Savings projections are estimates based only on manually recorded activity. Installed mobile testing remains pending. v1.3: no paid APIs or ads.
 
 ## Versioning
 Update app display version, CSS/JS URLs and service-worker cache name together on future releases. Do not clear localStorage on updates.
